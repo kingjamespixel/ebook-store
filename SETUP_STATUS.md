@@ -29,6 +29,12 @@ Last updated: 23 November 2026.
 | Meta Pixel and CAPI | Yes, both. Owner has a Meta business account. |
 | Background | This store is a replica of the owner's own store (christianpositive.online) for the owner's brother. It uses its own accounts, keys, database and storage; nothing is copied from the other store's portal or data. |
 
+## URGENT (5 Dec 2026): domain suspended by Namecheap
+
+Public DNS on 5 Dec 2026 16:15 UTC: the nameservers for evergreenchristian.online are failed-whois-verification.namecheap.com and verify-contact-details.namecheap.com, and the domain resolves to 198.54.117.242 (Namecheap). The store and the email forwarding are unreachable. This is Namecheap's suspension for unverified WHOIS contact details (ICANN rule). The Cloudflare Worker, database and files are not affected.
+
+Owner fix: verify the registrant email at Namecheap (verification email, or Namecheap > Domain List > evergreenchristian.online > resend verification), then check that the nameservers are back to mack.ns.cloudflare.com and mariah.ns.cloudflare.com (set them under Nameservers > Custom DNS if not). Allow up to a few hours for DNS to update.
+
 ## Where things stand
 
 | Area | State | Evidence or next step |
