@@ -33,6 +33,8 @@ Last updated: 23 November 2026.
 
 Public DNS on 5 Dec 2026 16:15 UTC: the nameservers for evergreenchristian.online are failed-whois-verification.namecheap.com and verify-contact-details.namecheap.com, and the domain resolves to 198.54.117.242 (Namecheap). The store and the email forwarding are unreachable. This is Namecheap's suspension for unverified WHOIS contact details (ICANN rule). The Cloudflare Worker, database and files are not affected.
 
+Still suspended on 8 Dec 2026 06:38 UTC (same Namecheap nameservers). Reached directly through Cloudflare, the store works: `/` redirects to `/books/`, the store, `/author/`, the catalog API and short links answer normally. Deadline: Cloudflare deletes a Free-plan zone 7 days after it enters "Moved" status (nameservers no longer pointing to Cloudflare), and purges it 7 days after that (https://developers.cloudflare.com/dns/zone-setups/reference/domain-status/). If the zone is deleted, re-add evergreenchristian.online in Cloudflare (new nameserver pair), set the new nameservers at Namecheap, re-create the MX, SPF and other records listed in this file, and retry the latest Workers Build so the Custom Domain is attached again. The Worker, D1 database and R2 files are account-level and are not deleted with the zone.
+
 Owner fix: verify the registrant email at Namecheap (verification email, or Namecheap > Domain List > evergreenchristian.online > resend verification), then check that the nameservers are back to mack.ns.cloudflare.com and mariah.ns.cloudflare.com (set them under Nameservers > Custom DNS if not). Allow up to a few hours for DNS to update.
 
 ## Where things stand
